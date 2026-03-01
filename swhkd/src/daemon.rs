@@ -316,6 +316,7 @@ async fn main() -> Result<(), Box<dyn Error>> {
         (Key::KEY_RIGHTCTRL, config::Modifier::Control),
         (Key::KEY_LEFTSHIFT, config::Modifier::Shift),
         (Key::KEY_RIGHTSHIFT, config::Modifier::Shift),
+        (Key::KEY_CAPSLOCK, config::Modifier::Hyper),
     ]);
 
     let repeat_cooldown_duration: u64 = args.cooldown;

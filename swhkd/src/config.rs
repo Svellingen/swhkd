@@ -90,6 +90,7 @@ pub enum Modifier {
     Altgr,
     Control,
     Shift,
+    Hyper,
     Any,
 }
 
@@ -211,6 +212,7 @@ fn sweet_def_to_kb(def: &Definition) -> KeyBinding {
             sweet::Modifier::Alt => Some(Modifier::Alt),
             sweet::Modifier::Altgr => Some(Modifier::Altgr),
             sweet::Modifier::Shift => Some(Modifier::Shift),
+            sweet::Modifier::Hyper => Some(Modifier::Hyper),
             sweet::Modifier::Omission => None,
         })
         .collect();
